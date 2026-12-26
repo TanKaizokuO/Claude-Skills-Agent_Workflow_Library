@@ -16,14 +16,14 @@ You don't remember every skill, so ask. Find the row that matches the situation,
    - **Yes** → `/plan-to-issues` to file the plan as GitHub issues, each with a full implementation plan, then `/build-and-review` per issue, clearing context between issues.
    - **No** → `/build-and-review` right here.
 
-   `/build-and-review` drives `/tdd` slice by slice, runs `/code-review` on the diff, then commits on the working branch. Use `/tdd` alone for one test-first behaviour, `/code-review` alone to review a branch or PR.
+   `/build-and-review` drives `/tdd` slice by slice, runs `/mattpocock-skills:code-review` on the diff, then commits on the working branch. Use `/tdd` alone for one test-first behaviour, `/mattpocock-skills:code-review` alone to review a branch or PR.
 
 Plan as GitHub issues? `/plan-to-issues`. Keep state docs honest with `/sync-docs`.
 
 ## On-ramps
 
 - **Issues from other people piling up** → `/triage-issues`. Not for issues `/plan-to-issues` filed; those are already agent-ready.
-- **Hard bug** → `/diagnosing-bugs`. **Merge or rebase conflict** → `/resolving-merge-conflicts`.
+- **Hard bug** → `/diagnosing-bugs`.
 
 ## Codebase health
 
@@ -32,17 +32,17 @@ Plan as GitHub issues? `/plan-to-issues`. Keep state docs honest with `/sync-doc
 
 ## Review
 
-- `/code-review` for standards + spec since a fixed point. `/lock-in-code-review` for the strict, parallel maintainability pass.
+- `/mattpocock-skills:code-review` for standards + spec since a fixed point. `/lock-in-code-review` for the strict, parallel maintainability pass.
 
 ## Delegation and context
 
 - `/orchestrate` to run the session as an orchestrator over subagents.
-- At ~100k tokens or a task boundary: `/handoff`, then `/clear`. Never `/compact`.
+- Only past 200k tokens: `/handoff`, then `/clear`. Never `/compact`.
 - Hand a decision to someone else → `/lets-delegate-this-decision`. Spec a recurring loop → `/create-workflow`. Walk a manual procedure → `/auto-mato`.
 
 ## Status and upkeep
 
-`/whats-next` (read-only status), `/sync-docs`, `/push-to-gh`, `/pull-from-gh`, `/llm-cost-audit`, `/token-ledger-update`, `/declutter`.
+`/whats-next` (read-only status), `/sync-docs`, `/push-to-gh`, `/pull-from-gh`, `/llm-cost-audit`, `/declutter`.
 
 ## Learning and skill writing
 

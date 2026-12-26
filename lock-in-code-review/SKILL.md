@@ -45,7 +45,7 @@ Every review worker prompt contains: the target diff command, its scope, the rub
 
 ```
 Verdict for scope: blocker | request-changes | clean
-Findings (max 8, highest conviction first; ≤2 cosmetic nits total):
+Findings (every one the code supports, highest conviction first; cosmetic nits last):
 - [severity: blocker|major|minor] [priority 1–7 from rubric] path:line(-line)
   Problem: one or two sentences, structural not cosmetic.
   Remedy: the concrete restructure (what disappears / moves / merges).

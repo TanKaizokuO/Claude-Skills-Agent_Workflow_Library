@@ -1,6 +1,6 @@
 ---
 name: update-token-ledger-classic
-description: Refresh the "Token Ledger" classic artifact (https://claude.ai/artifact/8NtpSyfFhHjrT1qtpCwRQW), built by tokentrack.py from the token-tracker repo's main branch, then open it. Use when the user says "update the classic token ledger", "refresh token ledger classic", or "update the old token ledger". Not for the React Token Ledger (token-ledger-update).
+description: Refresh the "Token Ledger" classic artifact (https://claude.ai/artifact/8NtpSyfFhHjrT1qtpCwRQW), built by tokentrack.py from the token-tracker repo's main branch, then open it. Use when the user says "update the classic token ledger", "refresh token ledger classic", or "update the old token ledger".
 ---
 
 # Update Token Ledger Classic
@@ -11,7 +11,7 @@ The page is one self-contained HTML file that `tokentrack.py dashboard` renders 
 - `W=<session scratchpad>/token-ledger-classic`
 
 Rules:
-- Never switch branches or edit files in `~/Code/projects/token-tracker`. The build works on a `git archive` export.
+- Never switch branches or edit files in `~/Code/projects/Dev_Tools_Projects/Agentic_AI_Tools/token-tracker-Agent_Cost_Reports`. The build works on a `git archive` export.
 - Money is INR (₹), rate from `currency.per_usd` in pricing.json.
 
 ## Steps

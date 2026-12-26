@@ -29,7 +29,7 @@ Done when every open item is ranked or dropped with a reason (ignore list, other
 
 ## 3. Report
 
-Write at most ~10 lines in plain ASD-STE100 words with the glossary's terms:
+Write a report the user can take in at a glance, in plain ASD-STE100 words with the glossary's terms:
 
 ```
 Today 2026-09-15. Docs last updated: TODO.md 09-08, ROADMAP.md 08-23.
@@ -46,4 +46,4 @@ Leave out empty lines ("Blocked: none").
 
 Close with one offer: "Do you want item 1 as a prompt for another agent?" When the user already asked for the next step "in form of a prompt", write that prompt instead of the offer. The prompt is self-contained: goal, repo path, files, the box to use, the repo's rules for that box (such as one-line commands and `uv run python`), and a completion criterion.
 
-Done when the report has at most ~10 lines plus the offer or prompt, every Next line has a tag, and `git status --short` prints the same baseline as in step 1.
+Done when the report holds only what the user needs to pick the next step, plus the offer or prompt, every Next line has a tag, and `git status --short` prints the same baseline as in step 1.

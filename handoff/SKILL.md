@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: Write a self-contained handoff file to /tmp so a fresh session can resume the work. Use when the user runs /handoff, or before /clear at a task boundary or when context is large.
+description: Write a self-contained handoff file to /tmp so a fresh session can resume the work. Use when the user runs /handoff, or before /clear once context has passed 200k tokens.
 disable-model-invocation: true
 ---
 

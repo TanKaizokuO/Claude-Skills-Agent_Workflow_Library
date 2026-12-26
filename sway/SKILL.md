@@ -15,7 +15,7 @@ Every shell command starts with `export _ZO_DOCTOR=0;` (silences a zoxide warnin
 | `~/.config/sway/config.bak-YYYY-MM-DD` | backups. **Never read these to answer a question** — grep hits here have burned a past session |
 | `~/.config/sway/scripts/lock.sh` | swaylock wrapper: blurred wallpaper, cached per image+mtime |
 | `~/.config/sway/scripts/screenshot.sh` | grim+slurp, `region` \| `full` |
-| `~/.config/sway/themes/*.conf` | color palettes (Red Mountain is live, Catppuccin Mocha is the spare) |
+| `~/.config/sway/themes/*.conf` | color palettes (the live colors come from `~/.config/glass-themes/current/sway-colors.conf`, not from here) |
 | `~/.config/{waybar,fuzzel,mako,kitty,rofi}/` | the satellites — theme changes must land here too |
 
 There is no `~/.config/sway/config.d/`. Only `/etc/sway/config.d/*` is included, at the last line.
@@ -45,11 +45,11 @@ Geometry is: monitor at `position 0 0` (left), laptop `eDP-1 scale 1.5 position 
 
 **Reload, never restart.** `restart` is i3-only; `$mod+Shift+r` is bound to `reload` for muscle memory.
 
-`$mod` is `Mod4` (Super). Taken: `t`/`Return` kitty, `c` code, `a` antigravity, `Shift+a` android-studio, `b` brave, `x` yazi, `Shift+x` nautilus, `n` nm-editor, `d` rofi, `q` kill, `f` fullscreen, `s`/`w`/`e` layouts, `h`/`v` split, `1-0` + Shift workspaces, arrows + Shift movement, `Shift+c`/`Shift+r` reload, `Shift+e` exit, `Shift+l` lock, `Print`/`$mod+Print` screenshots. Clipboard deliberately uses `Ctrl+Alt+v` (picker), `Ctrl+Alt+Shift+v` (delete), `Ctrl+Alt+Shift+Delete` (wipe) — **not** `$mod+v`, which is split-vertical. `$mod+space`, `$mod+Shift+space`, and `floating_modifier` were free as of the last audit — re-grep before claiming it.
+`$mod` is `Mod4` (Super). Taken: `t`/`Return` kitty, `c` code, `a` antigravity, `Shift+a` android-studio, `b` brave, `x` yazi, `Shift+x` nautilus, `n` nm-editor, `d` fuzzel, `space` Gemini app in Brave, `Tab` window switcher, `q` kill, `f` fullscreen, `s`/`w`/`e` layouts, `h`/`v` split, `1-0` + Shift workspaces, arrows + Shift movement, `Shift+c`/`Shift+r` reload, `Shift+e` exit, `Shift+l` lock, `Print`/`$mod+Print` screenshots. Clipboard deliberately uses `Ctrl+Alt+v` (picker), `Ctrl+Alt+Shift+v` (delete), `Ctrl+Alt+Shift+Delete` (wipe) — **not** `$mod+v`, which is split-vertical. `$mod+Shift+space` and `floating_modifier` were free as of the last audit — re-grep before claiming it.
 
 Rofi runs under XWayland; fuzzel and mako are native. Prefer fuzzel for anything new.
 
-**A theme change is never one file.** Window colors live in the `client.*` block in the sway config; the same palette is mirrored by hand into `~/.config/fuzzel/fuzzel.ini` (`[colors]`, plus `[border] width=4 radius=0` to match `default_border pixel 4`), `~/.config/waybar/style.css`, mako, and kitty. Changing one and not the others is the usual complaint. Current palette — Red Mountain: `#9E3046` focused border, `#0D1624` bg, `#D6DCE6` text, `#C44752` indicator, `#263344` inactive, `#070B14` background.
+**A theme change is never one file.** The sway config takes its window colors from `~/.config/glass-themes/current/sway-colors.conf`. Fuzzel, waybar, mako and kitty must carry the same palette, and fuzzel's `[border]` must match sway's `default_border`. Changing one and not the others is the usual complaint. Read the current colors from those files, not from this skill.
 
 Clipboard history is cliphist, fed by two `wl-paste --watch` execs (text and image, separately — both are needed). It uses wlr-data-control, so nothing X11 is involved. CopyQ was removed deliberately; do not suggest it.
 

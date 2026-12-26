@@ -56,6 +56,38 @@
       ],
       "verified_on": "2026-11-18",
       "note": "OpenRouter openai/gpt-6.2-astra Standard rates (Azure, Amazon Bedrock, OpenAI): in 8, out 40, cache read 0.40 per M, screenshot supplied by the owner on 2026-11-18. No cache-write rate listed; cw5m/cw1h set to input, as for gpt-6-luna."
+    },
+    "claude-opus-5-6": {
+      "in": 4.0,
+      "out": 20.0,
+      "cw5m": 5.0,
+      "cw1h": 8.0,
+      "cr": 0.2,
+      "_verified_rates": [
+        "in",
+        "out",
+        "cw5m",
+        "cw1h",
+        "cr"
+      ],
+      "verified_on": "2026-12-23",
+      "note": "Anthropic pricing page https://platform.claude.com/docs/en/about-claude/pricing, standard rates, confirmed by the owner on 2026-12-23."
+    },
+    "claude-sonnet-5-6": {
+      "in": 2.0,
+      "out": 10.0,
+      "cw5m": 2.5,
+      "cw1h": 4.0,
+      "cr": 0.1,
+      "_verified_rates": [
+        "in",
+        "out",
+        "cw5m",
+        "cw1h",
+        "cr"
+      ],
+      "verified_on": "2026-12-23",
+      "note": "Anthropic pricing page https://platform.claude.com/docs/en/about-claude/pricing, standard rates, confirmed by the owner on 2026-12-23."
     }
   }
 }

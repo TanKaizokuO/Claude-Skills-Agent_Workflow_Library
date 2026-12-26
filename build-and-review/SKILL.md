@@ -8,7 +8,7 @@ Implement the work described in the spec, tickets or plain description.
 ## Before starting
 
 - If the input has no checkable definition of done (acceptance criteria or a clear end state), ask with `AskUserQuestion` before building. Do not guess one.
-- Read and search through the `scout` subagent, not in the main context.
+- Use the `scout` subagent for wide searches; do small lookups yourself.
 - If the current branch is the default branch, create a working branch first.
 
 ## Build
@@ -19,7 +19,7 @@ Implement the work described in the spec, tickets or plain description.
 
 ## Finish
 
-1. Run `/code-review` on the work.
+1. Run `/mattpocock-skills:code-review` on the work.
 2. Commit to the working branch.
 
 Never push, open a PR or merge from this skill; those belong to the caller.

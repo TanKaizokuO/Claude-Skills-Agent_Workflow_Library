@@ -42,7 +42,7 @@ State transitions: an unlabeled issue normally goes to `needs-triage` first; fro
 
 ## Invocation
 
-The maintainer invokes `/triage-issues` and describes what they want. If the request is ambiguous (which issue, which tracker), ask with `AskUserQuestion` before acting. Read issues and code through the `scout` subagent. Examples:
+The maintainer invokes `/triage-issues` and describes what they want. If the request is ambiguous (which issue, which tracker), ask with `AskUserQuestion` before acting. Use the `scout` subagent when there are many issues or files to read; read a single issue yourself. Examples:
 
 - "Show me anything that needs my attention"
 - "Let's look at #42" (issue or PR)

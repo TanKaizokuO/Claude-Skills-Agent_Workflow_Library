@@ -3,7 +3,7 @@
 # Usage: build.sh <work dir>   -> writes <work dir>/out/token-ledger-classic.html
 set -euo pipefail
 W=${1:?usage: build.sh <work dir>}
-REPO=/home/tankaizokuo/Code/projects/token-tracker
+REPO=/home/tankaizokuo/Code/projects/Dev_Tools_Projects/Agentic_AI_Tools/token-tracker-Agent_Cost_Reports
 SKILL=$(cd "$(dirname "$0")/.." && pwd)
 rm -rf "$W/src" && mkdir -p "$W/src" "$W/out"
 git -C "$REPO" fetch -q origin main || echo "warn: fetch failed, using local main"

@@ -50,5 +50,5 @@ Then the options:
 After the last tier:
 
 1. Append the decisions to `DECISIONS.md` in the working directory (create if missing), one entry per decision: date, question, my answer, why. Include any decisions you made on my behalf under a "defaulted" label.
-2. Give a 3-6 line summary of what was decided and what you will now do.
+2. Say briefly what was decided and what you will now do, so I can catch a wrong decision before you start.
 3. Execute the task with no further questions. Re-ask only when something both blocks the work and could not have been foreseen; otherwise pick the recommended default and record it in `DECISIONS.md`.
