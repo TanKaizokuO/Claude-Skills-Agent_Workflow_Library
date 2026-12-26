@@ -112,3 +112,7 @@ If omp already has its own copy of a skill (some have diverged), check before re
 2. Add `disable-model-invocation: true` if it should only run when you ask.
 3. Put helper scripts and data next to it (see `llm-cost-audit/`). Shared reference material goes in `_shared/`.
 4. Add a row to the table above.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The notice for the skills adapted from Matt Pocock's repository is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
