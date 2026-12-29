@@ -1,6 +1,6 @@
 # claude-skills
 
-Personal skills for [Claude Code](https://claude.com/claude-code) and omp (oh-my-pie). Each skill is a directory with a `SKILL.md`: YAML frontmatter (`name`, `description`) followed by the instructions the agent loads when the skill is invoked.
+Skills I use with [Claude Code](https://claude.com/claude-code) and omp (oh-my-pie). Some I wrote, and some are copied or adapted from others: see [Credits](#credits). Each skill is a directory with a `SKILL.md`: YAML frontmatter (`name`, `description`) followed by the instructions the agent loads when the skill is invoked.
 
 Skills marked **manual** set `disable-model-invocation: true`. They only run when you type the slash command; the model never triggers them on its own.
 
@@ -95,13 +95,29 @@ If omp already has its own copy of a skill (some have diverged), check before re
 
 ## Credits
 
-`grill-engine`, `converge-with-me`, `converge-with-docs` and `handoff` are inspired by skills in Matt Pocock's [mattpocock/skills](https://github.com/mattpocock/skills). They are adapted to my own workflow, so they differ from the originals.
+Some skills here are other people's work. The ideas and most of the text in this first table are theirs; I renamed the skills and made small changes to fit my setup.
+
+| Skill here | Original | Author |
+|---|---|---|
+| [`auto-mato`](auto-mato/SKILL.md) | `wizard` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`create-workflow`](create-workflow/SKILL.md) | `loop-me` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`improve-architecture`](improve-architecture/SKILL.md) | `improve-codebase-architecture` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`lets-delegate-this-decision`](lets-delegate-this-decision/SKILL.md) | `to-questionnaire` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`my-writing-great-skills`](my-writing-great-skills/SKILL.md) | `writing-great-skills` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`setup-repo-skills`](setup-repo-skills/SKILL.md) | `setup-matt-pocock-skills` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`teach-me`](teach-me/SKILL.md) | `teach` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`triage-issues`](triage-issues/SKILL.md) | `triage` | Matt Pocock, [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [`lock-in-code-review/RUBRIC.md`](lock-in-code-review/RUBRIC.md) | `thermo-nuclear-code-quality-review` | Cursor, [cursor/plugins](https://github.com/cursor/plugins/tree/main/thermos) |
+
+These are adapted from skills in [mattpocock/skills](https://github.com/mattpocock/skills) and differ more from the originals: `grill-engine`, `converge-with-me`, `converge-with-docs`, `handoff` and `build-and-review`.
+
+Both sources use the MIT licence. Their notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## What is not tracked
 
-`.gitignore` leaves out everything that is not authored here:
+`.gitignore` leaves out:
 
-- Third-party skills: `heroui-react`, `impeccable`, `teach`, and the installed AWS skills.
+- Third-party skills installed as they are: `heroui-react`, `impeccable`, `teach`, and the installed AWS skills.
 - `synced/`, which holds skills mirrored from claude.ai.
 - `remote-run/`, which contains local SSH credentials.
 - Local and agent files: `.venv/`, `.env*`, `.omp/`, `.claude/`, caches.
@@ -115,4 +131,4 @@ If omp already has its own copy of a skill (some have diverged), check before re
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The notice for the skills adapted from Matt Pocock's repository is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT, see [LICENSE](LICENSE). The notices for the skills that come from Matt Pocock and Cursor are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
